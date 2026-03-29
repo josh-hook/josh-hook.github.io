@@ -1,6 +1,6 @@
 baseURL = "https://josh-hook.github.io/"
 languageCode = "en-gb"
-title = "Stuff"
+title = "josh-hook"
 theme = "PaperMod"
 
 [params]
