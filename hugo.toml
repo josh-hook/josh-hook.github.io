@@ -1,0 +1,7 @@
+baseURL = "https://josh-hook.github.io/"
+languageCode = "en-gb"
+title = "Stuff"
+theme = "PaperMod"
+
+[params]
+  homeInfoParams = { Title = "Hi, I'm Josh", Content = "Writing about eBPF, Kubernetes, and systems engineering." }
